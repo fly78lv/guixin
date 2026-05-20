@@ -1,0 +1,1 @@
+{"query": "需要一个能处理高并发Redis分布式死锁的Go后端工程师", "must_have_abilities": ["Go", "Redis", "高并发"], "filters": {}, "top_k": 3}

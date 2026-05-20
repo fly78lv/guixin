@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(pip install *)",
+      "Bash(timeout 5 python -c ' *)",
+      "Bash(curl -s http://localhost:8000/health)",
+      "Bash(start /B uvicorn search_pipeline:app --host 0.0.0.0 --port 8000)",
+      "Bash(python -m json.tool)",
+      "Bash(python -c ' *)",
+      "Bash(curl -s http://localhost:8001/health)",
+      "Bash(curl -s -X POST http://localhost:8001/api/v1/search -H 'Content-Type: application/json' -d '{ *)",
+      "Bash(curl -s -X POST http://localhost:8001/api/v1/search -H \"Content-Type: application/json\" -d @test_query.json)",
+      "Bash(taskkill /f /im python.exe)",
+      "Bash(curl -s -X POST http://localhost:8001/api/v1/search/debug -H \"Content-Type: application/json\" -d \"{\\\\\"query\\\\\":\\\\\"Go Redis 高并发\\\\\",\\\\\"must_have_abilities\\\\\":[\\\\\"Go\\\\\"],\\\\\"top_k\\\\\":3}\")"
+    ]
+  }
+}
